@@ -1,4 +1,4 @@
-# 0. Features you can access without an account
+### 0. Features you can access without an account
 * User can view the movie info, but cannot leave reviews, or add/remove movie from their watchlist.
 
 ### 1. Sign up
