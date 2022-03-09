@@ -59,13 +59,13 @@
 * `movie_Id` references `movies` table
 * `watchlist_Id` references `watchlists` table
 
- `genres`
+ `countries`
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
-| genre | varchar | not null |
+| name | varchar | not null |
 
- `genreJoinMovies`
+ `countryJoinMovies`
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
