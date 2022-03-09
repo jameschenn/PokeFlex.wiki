@@ -1,5 +1,5 @@
 [Database Diagram] https://dbdiagram.io/d/62287aaf61d06e6eadcd13c0
-![horrorHub](https://user-images.githubusercontent.com/94093737/157489645-65244ba9-4a09-40f5-883f-2454a82d5898.png)
+![horrorHub](https://user-images.githubusercontent.com/94093737/157509663-e60f0c2a-95dd-40e6-9e9b-d5492ff8de83.png)
 
 
 
@@ -22,8 +22,7 @@
 | title | varchar | not null |
 | image | varchar | not null |
 | year | integer | not null |
-| country | varchar | not null |
-| genre | varchar | not null |
+| cast | varchar | not null |
 | plot | text | not null |
 
 
@@ -69,7 +68,7 @@
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
-| genre_Id | integer | not null |
+| country_Id | integer | not null |
 | movie_Id | integer | not null |
-* `genre_Id` references `genres` table
+* `country_Id` references `countries` table
 * `movie_Id` references `movies` table
