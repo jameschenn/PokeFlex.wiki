@@ -32,7 +32,7 @@ Acceptance Criteria:
 ## Watchlists
 
 ### Create
-* As a logged in user, I can create a collection of movies and separate them by watched status. Watch Status include: _"Will Watch", "Currently Watching", and "Have Watched"_
+* As a logged in user, I can add movies to separate watchlists based off of watched status. Watch Status include: _"Will Watch", "Currently Watching", and "Have Watched"_
 
 Acceptance Criteria:
 * On a specific movie's page:
