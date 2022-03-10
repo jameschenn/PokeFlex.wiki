@@ -32,15 +32,35 @@ Acceptance Criteria:
 ## Watchlists
 
 ### Create
-* As a logged in user, I can create a collection of movies and separate them by watched status. _Please refer to watch status section_
-### 4. Adding and removing movies onto their watchlist
-* When logged in, users should be able to add/remove movies onto their watchlist
-* Acceptance Criteria:
-  * For logged in users, every movie has a dropdown indicating the three specified watchlists
+* As a logged in user, I can create a collection of movies and separate them by watched status. Watch Status include: _"Will Watch", "Currently Watching", and "Have Watched"_
 
-### 4a. Watched Status (will watch, have watched, etc.)
-* Will watch, currently watching, and have watched will redirect the user to it's respective page. For now, we will use the routes '/willwatch', '/watching', and '/watched' 
+Acceptance Criteria:
+* On a specific movie's page:
+> * There should be a dropdown menu asking me which watchlist do I want to add this movie too, and a "Add to collection" button to confirm.
+> * Once I have successfully added the movie to my specific watchlist, I will not be redirected from the movie's page, but a message will be displayed saying "${Movie} has been successfully added to ${watchlist}." 
 
+### Read
+* As a logged in user, I can view all of my collections
+
+Acceptance Criteria:
+* When I click on my specific watchlist on the sidebar, I should be able to view my collections, and the movies within them.
+
+### Update
+* As a logged in user, I should be able to edit my own collections
+
+Acceptance Criteria:
+* Next to each movie in my collection, I should see an "Edit watch status" button
+* Once I click on the button, I should see a dropdown allowing me to edit the watch status and remove it from the current watchlist, and add it to the selected watchlist.
+* Once successfully edited, the page should refresh and render the update. 
+
+### Delete
+* As a logged in user, I should be able to delete a movie off of my watchlist.
+
+Acceptance Criteria:
+* When viewing a watchlist, I should see a delete button next to the "Edit watch status" button next to the movie that I want to delete.
+* I should be prompted to confirm that I want to delete this review.
+* If deleted successfully, the page will refresh, and the post will be removed from the list.
+* If the user attempts to delete a post that doesn't exist, display an error message to the user.
 
 ## Reviews
 
