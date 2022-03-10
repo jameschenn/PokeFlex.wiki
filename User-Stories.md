@@ -1,6 +1,3 @@
-### 0. Features you can access without an account
-* User can view the movie info, but cannot leave reviews, or add/remove movie from their watchlist.
-
 ### 1. Sign up
 * User will create a username and password to sign up for Horrorhub.
 * User will be redirected to the '/signup' route, and provided with a signup form, and redirected to the '/profile/:id' route after signing up.
@@ -22,6 +19,20 @@
   * When user signs out, they are redirected to the '/' route. 
   * Revokes access from their account **for now** until they sign back in 
 
+## Movies
+
+### Read
+* As a user, I can navigate to a page that displays all of the horror movies in the database.
+
+Acceptance Criteria: 
+* There should be a navigation link to the "/movies" page.
+* The list of movies should be easy to read and tell apart from one another
+* Each movie should include a link to that movie's single resource page **(/movies/:id)**.
+
+## Watchlists
+
+### Create
+* As a logged in user, I can create a collection of movies and separate them by watched status. _Please refer to watch status section_
 ### 4. Adding and removing movies onto their watchlist
 * When logged in, users should be able to add/remove movies onto their watchlist
 * Acceptance Criteria:
@@ -58,7 +69,7 @@ Acceptance Criteria:
 * If the form is submitted correctly, I should be redirected to the movie's page with my edited review.
 
 ### Delete
-*As a logged in user, I can delete my own reviews.
+* As a logged in user, I can delete my own reviews.
 
 Acceptance Criteria:
 * If I am viewing my reviews from the My Reviews **(users/:id/reviews)** page, I should see a delete button next to the edit button next to the review that I want to delete.
