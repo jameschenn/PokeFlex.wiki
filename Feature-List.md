@@ -14,24 +14,23 @@ Horrorhub is a social cataloging application website with a list-like system to 
 ## 1. User Authentication 
 * User can sign up, log in, and log out.
 * User can use a demo log in to try the site.
-* Users can't use certain features without logging in. 
+* Users can't rate, write reviews and add/remove movies from watchlist without logging in. 
 * Logged in users are directed to their profile page.
 * Logged out users are directed to the homepage.
 
 ## 2. Movies
-* User can view a database of movies.
-* If user clicks on movie link, user is redirected to movie page and can see information and reviews about the movie.
+* Users can view a list of horror movies.
+* If a user clicks on movie link, user is redirected to movie page and can see information and reviews about the movie.
 
-## 3. Watchlist
-* Logged in users has a personal database of movies
-* Logged in users can add and remove movies from watchlist
-* There are 3 categories in the watchlist (watching, watched, plan to watch)
+## 3. Watchlists
+* Logged in users has a personal list of movies
+* There are 3 separate lists in the watchlist (currently watching, watched, plan to watch)
+* Logged in users can add or remove movies to one of the three watchlists 
+* Logged in users can move movies between different watchlists
 
 ## 4. Reviews
-* Logged in users can add, edit, and delete reviews from movie page
-* Logged in users can just add a rating without adding a review
-* All users can view reviews and ratings
+* All users can view reviews and ratings of the movies from other users
+* Logged in users can add, edit, and delete their own reviews from movie page
+* Logged in users can add a rating without adding a review
 
-## 5. Watched Status
-* Logged in users can add or remove movies to specific watchlist (watching, watched, plan to watch)
-* Logged in users can move movies between different watchlists
+
