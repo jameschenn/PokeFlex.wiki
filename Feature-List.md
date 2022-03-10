@@ -2,15 +2,6 @@
 
 Horrorhub is a social cataloging application website with a list-like system to organize and review horror movies.
 
-## Required Features for Approved Clones
-
-* User Authentication
-* Movies
-* Watchlists
-* Reviews
-* **BONUS** Search across multiple models
-* **BONUS** Tags
-
 ## 1. User Authentication 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
