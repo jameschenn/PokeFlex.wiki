@@ -33,4 +33,13 @@ Horrorhub is a social cataloging application website with a list-like system to 
 * Logged in users can add, edit, and delete their own reviews from the movie page
 * Logged in users can add a rating without adding a review
 
-
+## 5. Production README
+7. Production README
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
