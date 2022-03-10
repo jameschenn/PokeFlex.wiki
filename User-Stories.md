@@ -37,6 +37,31 @@
 * As a logged in user, I can leave a review for said movie.
 
 Acceptance Criteria:
-> 
-* User does not get directed when add or leaving comment/review.
-* User has the ability to edit and remove comments they have left. User does not get redirected after that action.
+* At the bottom of the movie's page, there should be a form allowing me to add a review.
+* Said review should clearly indicate what information is necessary and required.
+* If the form is submitted with invalid or missing data, the form should re-render with error messages.
+* If the form is submitted correctly, the page will refresh, and I should see my review without being redirected.
+
+### Read
+* As a logged in user, I can view reviews I have written.
+
+Acceptance Criteria:
+* If I click on the "My Reviews" link on the sidebar, I should be redirected to the My Reviews **(users/:id/reviews)** page and be able to view all the reviews I have written.
+
+### Update
+* As a logged in user, I can edit my own reviews
+
+Acceptance Criteria:
+* Whether I am viewing my review from the My Reviews **(users/:id/reviews)** page or from the movie page, I should see an "Edit Review" button next to my review. When clicked, a form appears that allows me to edit a review.
+* Said review should clearly indicate what information is necessary and required.
+* If the form is submitted with invalid or missing data, the form should re-render with error messages.
+* If the form is submitted correctly, I should be redirected to the movie's page with my edited review.
+
+### Delete
+*As a logged in user, I can delete my own reviews.
+
+Acceptance Criteria:
+* If I am viewing my reviews from the My Reviews **(users/:id/reviews)** page, I should see a delete button next to the edit button next to the review that I want to delete.
+* I should be prompted to confirm that I want to delete this review.
+* If deleted successfully, the page will refresh, and the post will be removed from the list.
+* If the user attempts to delete a post that doesn't exist, display an error message to the user.
