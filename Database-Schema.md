@@ -5,7 +5,7 @@
 
 
 
-# `users`
+## `users`
 | column name | column type | constraints|
 |-------------|-------------|------------|
 | id | integer | not null, primary key |
@@ -26,7 +26,7 @@
 | plot | text | not null |
 
 
-### `reviews`
+## `reviews`
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
@@ -40,7 +40,7 @@
 * `movie_Id` references `movies` table
 
 
- `watchlists`
+## `watchlists`
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
