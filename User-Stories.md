@@ -1,8 +1,9 @@
 ### 1. Sign up
 * User will create a username and password to sign up for Horrorhub.
-* User will be redirected to the '/signup' route, and provided with a signup form, and redirected to the '/profile/:userId' route after signing up.
-* If username already exists, we will display the message "Username already exists, please try again."
-* Password needs to match in both password and verify password forms to pass, or we will display the message "Password does not match, please try again."
+* Acceptance Criteria: 
+ * User will be redirected to the '/signup' route, and provided with a signup form, and redirected to the '/profile/:userId' route after signing up.
+ * If username already exists, we will display the message "Username already exists, please try again."
+ * Password needs to match in both password and verify password forms to pass, or we will display the message "Password does not match, please try again."
 
 ### 2. Log in
 * User will login with Username and password.
