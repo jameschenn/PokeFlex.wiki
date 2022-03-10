@@ -25,7 +25,7 @@
 ### Read
 * As a user, I can navigate to a page that displays all of the horror movies in the database.
 
-*Acceptance Criteria: 
+* Acceptance Criteria: 
   * There should be a navigation link to the "/movies" page.
   * The list of movies should be easy to read and tell apart from one another
   * Each movie should include a link to that movie's single resource page **(/movies/:movieId)**.
@@ -35,7 +35,7 @@
 ### Create
 * As a logged in user, I can add movies to separate watchlists based off of watched status. Watch Status include: _"Will Watch", "Currently Watching", and "Have Watched"_
 
-*Acceptance Criteria:
+* Acceptance Criteria:
   * On a specific movie's page:
   > * There should be a dropdown menu asking me which watchlist do I want to add this movie too, and a "Add to collection" button to confirm.
   > * Once I have successfully added the movie to my specific watchlist, I will not be redirected from the movie's page, but a message will be displayed saying "${Movie} has been successfully added to ${watchlist}." 
@@ -43,13 +43,13 @@
 ### Read
 * As a logged in user, I can view all of my collections
 
-Acceptance Criteria:
-* When I click on my specific watchlist on the sidebar, I should be able to view my collections, and the movies within them.
+* Acceptance Criteria:
+  * When I click on my specific watchlist on the sidebar, I should be able to view my collections, and the movies within them.
 
 ### Update
 * As a logged in user, I should be able to edit my own collections
 
-*Acceptance Criteria:
+* Acceptance Criteria:
   * Next to each movie in my collection, I should see an "Edit watch status" button
   * Once I click on the button, I should see a dropdown allowing me to edit the watch status and remove it from the current watchlist, and add it to the selected watchlist.
   * Once successfully edited, the page should refresh and render the update. 
@@ -57,7 +57,7 @@ Acceptance Criteria:
 ### Delete
 * As a logged in user, I should be able to delete a movie off of my watchlist.
 
-*Acceptance Criteria:
+* Acceptance Criteria:
   * When viewing a watchlist, I should see a delete button next to the "Edit watch status" button next to the movie that I want to delete.
   * I should be prompted to confirm that I want to delete this review.
   * If deleted successfully, the page will refresh, and the post will be removed from the list.
@@ -68,7 +68,7 @@ Acceptance Criteria:
 ### Create
 * As a logged in user, I can leave a review for said movie.
 
-*Acceptance Criteria:
+* Acceptance Criteria:
   * At the bottom of the movie's page, there should be a form allowing me to add a review.
   * Said review should clearly indicate what information is necessary and required.
   * If the form is submitted with invalid or missing data, the form should re-render with error messages.
@@ -83,7 +83,7 @@ Acceptance Criteria:
 ### Update
 * As a logged in user, I can edit my own reviews
 
-*Acceptance Criteria:
+* Acceptance Criteria:
   * Whether I am viewing my review from the My Reviews **(users/:userId/reviews)** page or from the movie page, I should see an "Edit Review" button next to my review. When clicked, a form appears that allows me to edit a review.
   * Said review should clearly indicate what information is necessary and required.
   * If the form is submitted with invalid or missing data, the form should re-render with error messages.
@@ -92,7 +92,7 @@ Acceptance Criteria:
 ### Delete
 * As a logged in user, I can delete my own reviews.
 
-*Acceptance Criteria:
+* Acceptance Criteria:
   * If I am viewing my reviews from the My Reviews **(users/:userId/reviews)** page, I should see a delete button next to the edit button next to the review that I want to delete.
   * I should be prompted to confirm that I want to delete this review.
   * If deleted successfully, the page will refresh, and the post will be removed from the list.
