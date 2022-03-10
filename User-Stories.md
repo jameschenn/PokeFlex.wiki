@@ -1,13 +1,13 @@
 ### 1. Sign up
 * User will create a username and password to sign up for Horrorhub.
-* User will be redirected to the '/signup' route, and provided with a signup form, and redirected to the '/profile/:id' route after signing up.
+* User will be redirected to the '/signup' route, and provided with a signup form, and redirected to the '/profile/:userId' route after signing up.
 * If username already exists, we will display the message "Username already exists, please try again."
 * Password needs to match in both password and verify password forms to pass, or we will display the message "Password does not match, please try again."
 
 ### 2. Log in
 * User will login with Username and password.
 * Acceptance Criteria:
-  * User will login via /login route, and redirected to the '/profile/:id'
+  * User will login via /login route, and redirected to the '/profile/:userId'
   * If user incorrectly enters their username, we will display the message "Invalid username, please try again."
   * If user incorrectly enters their password, we will display the message "Invalid password, please try again."
   * User will use token-based authorization **for now**
@@ -27,7 +27,7 @@
 Acceptance Criteria: 
 * There should be a navigation link to the "/movies" page.
 * The list of movies should be easy to read and tell apart from one another
-* Each movie should include a link to that movie's single resource page **(/movies/:id)**.
+* Each movie should include a link to that movie's single resource page **(/movies/:movieId)**.
 
 ## Watchlists
 
@@ -77,13 +77,13 @@ Acceptance Criteria:
 * As a logged in user, I can view reviews I have written.
 
 Acceptance Criteria:
-* If I click on the "My Reviews" link on the sidebar, I should be redirected to the My Reviews **(users/:id/reviews)** page and be able to view all the reviews I have written.
+* If I click on the "My Reviews" link on the sidebar, I should be redirected to the My Reviews **(users/:userId/reviews)** page and be able to view all the reviews I have written.
 
 ### Update
 * As a logged in user, I can edit my own reviews
 
 Acceptance Criteria:
-* Whether I am viewing my review from the My Reviews **(users/:id/reviews)** page or from the movie page, I should see an "Edit Review" button next to my review. When clicked, a form appears that allows me to edit a review.
+* Whether I am viewing my review from the My Reviews **(users/:userId/reviews)** page or from the movie page, I should see an "Edit Review" button next to my review. When clicked, a form appears that allows me to edit a review.
 * Said review should clearly indicate what information is necessary and required.
 * If the form is submitted with invalid or missing data, the form should re-render with error messages.
 * If the form is submitted correctly, I should be redirected to the movie's page with my edited review.
@@ -92,7 +92,7 @@ Acceptance Criteria:
 * As a logged in user, I can delete my own reviews.
 
 Acceptance Criteria:
-* If I am viewing my reviews from the My Reviews **(users/:id/reviews)** page, I should see a delete button next to the edit button next to the review that I want to delete.
+* If I am viewing my reviews from the My Reviews **(users/:userId/reviews)** page, I should see a delete button next to the edit button next to the review that I want to delete.
 * I should be prompted to confirm that I want to delete this review.
 * If deleted successfully, the page will refresh, and the post will be removed from the list.
 * If the user attempts to delete a post that doesn't exist, display an error message to the user.
