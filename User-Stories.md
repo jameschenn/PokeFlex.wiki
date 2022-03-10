@@ -30,7 +30,13 @@
 ### 4a. Watched Status (will watch, have watched, etc.)
 * Will watch, currently watching, and have watched will redirect the user to it's respective page. For now, we will use the routes '/willwatch', '/watching', and '/watched' 
 
-### 5. Adding comments & reviews
-* When logged in, user can leave a review and comments under said movie. 
+
+## Reviews
+
+### Create
+* As a logged in user, I can leave a review for said movie.
+
+Acceptance Criteria:
+> 
 * User does not get directed when add or leaving comment/review.
 * User has the ability to edit and remove comments they have left. User does not get redirected after that action.
