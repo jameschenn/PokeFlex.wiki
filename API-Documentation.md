@@ -4,13 +4,13 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Watchlists
 * A logged in user can log into their user page
-  * `GET users/:userId/watchlist/:watchlistId`
+  * `GET users/:userId/watchlist/title`
 
 * A logged in user may delete movies off their own watchlist without causing a redirect or refresh
-  * `DELETE users/:userId/watchlist/:watchlistId`
+  * `DELETE users/:userId/watchlist/title`
 
 * A logged in user can update their watchlist
-  * `PUT users/:userId/watchlist/:watchlistId`
+  * `PUT users/:userId/watchlist/title`
 
 
 ## Reviews
@@ -21,7 +21,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `DELETE users/:userId/reviews/:reviewsId`
 
 * A logged in user can edit their reviews in every movie
-  * `PUT movies/:movieId/reviews`
+  * `PUT movies/:movieId/reviews/:reviewsId`
 
 * A logged in user can post a review to any movie
   * `POST movies/:movieId/reviews`
