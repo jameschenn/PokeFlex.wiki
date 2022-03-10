@@ -1,5 +1,4 @@
-[Database Diagram] https://dbdiagram.io/d/62287aaf61d06e6eadcd13c0
-![horrorHub](https://user-images.githubusercontent.com/94093737/157509663-e60f0c2a-95dd-40e6-9e9b-d5492ff8de83.png)
+![horrorhub2](https://user-images.githubusercontent.com/94093737/157567529-080f3258-e858-4bdc-baf2-26a6408e8db1.png)
 
 
 
@@ -44,12 +43,12 @@
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
-| name | varchar | not null |
+| watchstatus | varchar | not null |
 | user_Id | integer | not null |
 * `user_Id` references `users` table
 
 
- `watchlistJoinMovies`
+## `watchlistJoinMovies`
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
@@ -58,17 +57,3 @@
 * `movie_Id` references `movies` table
 * `watchlist_Id` references `watchlists` table
 
- `countries`
-| column name | column type | constraints |
-|-------------|-------------|-------------|
-| id | integer | not null, primary key |
-| name | varchar | not null |
-
- `countryJoinMovies`
-| column name | column type | constraints |
-|-------------|-------------|-------------|
-| id | integer | not null, primary key |
-| country_Id | integer | not null |
-| movie_Id | integer | not null |
-* `country_Id` references `countries` table
-* `movie_Id` references `movies` table
