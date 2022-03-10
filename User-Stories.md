@@ -77,7 +77,7 @@
 ### Read
 * As a logged in user, I can view reviews I have written.
 
-*Acceptance Criteria:
+* Acceptance Criteria:
   * If I click on the "My Reviews" link on the sidebar, I should be redirected to the My Reviews **(users/:userId/reviews)** page and be able to view all the reviews I have written.
 
 ### Update
