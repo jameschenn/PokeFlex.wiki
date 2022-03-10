@@ -9,18 +9,23 @@
 
 ### 2. Log in
 * User will login with Username and password.
-* User will login via /login route, and redirected to the '/profile/:id'
-* If user incorrectly enters their username, we will display the message "Invalid username, please try again."
-* If user incorrectly enters their password, we will display the message "Invalid password, please try again."
-* User will use token-based authorization **for now**
+* Acceptance Criteria:
+  * User will login via /login route, and redirected to the '/profile/:id'
+  * If user incorrectly enters their username, we will display the message "Invalid username, please try again."
+  * If user incorrectly enters their password, we will display the message "Invalid password, please try again."
+  * User will use token-based authorization **for now**
 
 ### 3. Sign out
-* When user signs out, they are redirected to the '/' route. 
-* Revokes access from their account **for now** until they sign back in 
+* A logged in user should be able to sign out at any time
+* Acceptance Criteria:
+  * There should be a sign out button
+  * When user signs out, they are redirected to the '/' route. 
+  * Revokes access from their account **for now** until they sign back in 
 
 ### 4. Adding and removing movies onto their watchlist
-* When logged in, users should be able to add movies onto their watchlist
-* When logged in, users should be able to organize and catalog movies that have watched, and want to watch. 
+* When logged in, users should be able to add/remove movies onto their watchlist
+* Acceptance Criteria:
+  * For logged in users, every movie has a dropdown indicating the three specified watchlists
 
 ### 4a. Watched Status (will watch, have watched, etc.)
 * Will watch, currently watching, and have watched will redirect the user to it's respective page. For now, we will use the routes '/willwatch', '/watching', and '/watched' 
