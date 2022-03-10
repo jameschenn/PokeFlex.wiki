@@ -4,9 +4,11 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Watchlists
 * A logged in user may delete movies off their own watchlist without causing a redirect or refresh
+
 `DELETE users/:userId/watchlist/:watchlistId`
 
 ## Reviews
 * A logged in user may delete their own reviews without causing a redirect or refresh
+
 `DELETE users/:userId/reviews/:reviewsId`
 
