@@ -40,7 +40,6 @@
 
 ### Read
 * As a logged in user, I can view all of my collections
-
 * Acceptance Criteria:
   * When I click on my specific watchlist on the sidebar, I should be able to view my collections, and the movies within them.
 
