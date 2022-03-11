@@ -3,7 +3,6 @@ Navbar
   * GET /
   * GET /login
   * GET /sign-up
-  * GET /logout
   * GET /movies
   * GET /watchlists
   * GET /watchlists/watched
@@ -11,3 +10,13 @@ Navbar
   * GET /watchlists/to-watch
 
 /movies
+ * This page will display all movies in the movie list
+   * Route to page
+     * GET /movies
+   
+
+/movies/movieId
+  * This page will get the user to a specific movie when clicked
+   * Route to specific movie
+     * GET /movies/movieId
+
