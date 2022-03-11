@@ -22,4 +22,13 @@
       * DELETE /movies/:id/reviews/:id
 
 ## /watchlists
+  * This page will get the user to their own watchlist when logged in
+    * Route to watchlist
+      * GET /watchlists
 
+## /watchlists/name
+  * This route will get the user to their specific watchlist when logged in
+    * Routes to specific watchlist
+      * GET /watchlists/watched
+      * GET /watchlists/watching
+      * GET /watchlists/to-watch
