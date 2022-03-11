@@ -17,6 +17,6 @@ Navbar
 
 /movies/movieId
   * This page will get the user to a specific movie when clicked
-   * Route to specific movie
-     * GET /movies/movieId
+    * Route to specific movie
+      * GET /movies/movieId
 
