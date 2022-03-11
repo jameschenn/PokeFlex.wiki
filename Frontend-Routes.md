@@ -10,6 +10,19 @@
   * GET /watchlists/to-watch
   * GET /movies/:movieId/reviews
 
+
+## /signup
+  * This route will get the user to the sign up form
+     * Routes to page
+       * GET /signup
+       * POST /signup
+
+## /login
+  * This route will get the user to the log in form
+      * Routes to page
+        * GET /login
+        * POST /login
+
 ## /movies
  * This page will display all movies in the movie list
     * Route to page
@@ -34,15 +47,3 @@
        * POST /movies/:movieId/reviews/
        * PUT /movies/:movieId/reviews/:reviewsId
        * DELETE /movies/:movieId/reviews/:reviewsId
-
-## /signup
-  * This route will get the user to the sign up form
-     * Routes to page
-       * GET /signup
-       * POST /signup
-
-## /login
-  * This route will get the user to the log in form
-      * Routes to page
-        * GET /login
-        * POST /login
