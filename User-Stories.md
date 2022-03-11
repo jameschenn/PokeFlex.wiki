@@ -37,8 +37,8 @@
 
 * Acceptance Criteria:
   * On a specific movie's page:
-  > * There should be a dropdown menu asking me which watchlist do I want to add this movie too, and a "Add to collection" button to confirm.
-  > * Once I have successfully added the movie to my specific watchlist, I will not be redirected from the movie's page, but a message will be displayed saying "${Movie} has been successfully added to ${watchlist}." 
+    * There should be a dropdown menu asking me which watchlist do I want to add this movie too, and a "Add to collection" button to confirm.
+    * Once I have successfully added the movie to my specific watchlist, I will not be redirected from the movie's page, but a message will be displayed saying "${Movie} has been successfully added to ${watchlist}." 
 
 ### Read
 * As a logged in user, I can view all of my collections
