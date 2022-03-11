@@ -34,7 +34,7 @@
 ## /movies/:movieId/reviews
   * This route will get the user to the reviews of every movie on the movie list
      * Routes to get/post/update/delete movie reviews:
-      * GET /movies/:movieId/reviews/:reviewsId
-      * POST /movies/:movieId/reviews/new
-      * PUT /movies/:movieId/reviews/:reviewsId
-      * DELETE /movies/:movieId/reviews/:reviewsId
+       * GET /movies/:movieId/reviews/:reviewsId
+       * POST /movies/:movieId/reviews/new
+       * PUT /movies/:movieId/reviews/:reviewsId
+       * DELETE /movies/:movieId/reviews/:reviewsId
