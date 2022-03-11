@@ -2,7 +2,7 @@
 * A navbar is displayed across all pages of the app, and contains links to:
   * GET /
   * GET /login
-  * GET /sign-up
+  * GET /signup
   * GET /movies
   * GET /watchlists
   * GET /watchlists/watched
@@ -20,12 +20,7 @@
     * Route to specific movie
       * GET /movies/:id
 
-## /watchlists
-  * This page will get the user to their own watchlist when logged in
-    * Route to watchlist
-      * GET /watchlists
-
-## /watchlists/name
+## /watchlists/title
   * This route will get the user to their specific watchlist when logged in
     * Routes to specific watchlist
       * GET /watchlists/watched
@@ -36,6 +31,18 @@
   * This route will get the user to the reviews of every movie on the movie list
      * Routes to get/post/update/delete movie reviews:
        * GET /movies/:movieId/reviews/:reviewsId
-       * POST /movies/:movieId/reviews/new
+       * POST /movies/:movieId/reviews/
        * PUT /movies/:movieId/reviews/:reviewsId
        * DELETE /movies/:movieId/reviews/:reviewsId
+
+## /signup
+  * This route will get the user to the sign up form
+     * Routes to page
+       * GET /signup
+       * POST /signup
+
+## /login
+  * This route will get the user to the log in form
+      * Routes to page
+        * GET /login
+        * POST /login
