@@ -12,7 +12,8 @@
 
 ## /movies
  * This page will display all movies in the movie list
-   * GET /movies
+    * Route to page
+      * GET /movies
    
 ## /movies/:id
   * This page will get the user to a specific movie when clicked
