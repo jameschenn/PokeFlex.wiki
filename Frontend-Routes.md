@@ -18,9 +18,6 @@
   * This page will get the user to a specific movie when clicked
     * Route to specific movie
       * GET /movies/:id
-      * POST /movies/:movieId/reviews/:reviewsId
-      * PUT /movies/:movieId/reviews/:reviewsId
-      * DELETE /movies/:movieId/reviews/:reviewsId
 
 ## /watchlists
   * This page will get the user to their own watchlist when logged in
@@ -33,3 +30,11 @@
       * GET /watchlists/watched
       * GET /watchlists/watching
       * GET /watchlists/to-watch
+
+## /movies/:movieId/reviews
+  * This route will get the user to the reviews of every movie on the movie list
+     * Routes to get/post/update/delete movie reviews:
+      * GET /movies/:movieId/reviews/:reviewsId
+      * POST /movies/:movieId/reviews/new
+      * PUT /movies/:movieId/reviews/:reviewsId
+      * DELETE /movies/:movieId/reviews/:reviewsId
