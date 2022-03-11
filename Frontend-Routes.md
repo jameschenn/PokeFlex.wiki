@@ -8,6 +8,7 @@
   * GET /watchlists/watched
   * GET /watchlists/watching
   * GET /watchlists/to-watch
+  * GET /movies/:movieId/reviews
 
 ## /movies
  * This page will display all movies in the movie list
@@ -17,9 +18,9 @@
   * This page will get the user to a specific movie when clicked
     * Route to specific movie
       * GET /movies/:id
-      * POST /movies/:id/reviews/:id
-      * PUT /movies/:id/reviews/:id
-      * DELETE /movies/:id/reviews/:id
+      * POST /movies/:movieId/reviews/:reviewsId
+      * PUT /movies/:movieId/reviews/:reviewsId
+      * DELETE /movies/:movieId/reviews/:reviewsId
 
 ## /watchlists
   * This page will get the user to their own watchlist when logged in
