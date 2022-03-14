@@ -1,2 +1,2 @@
-# BOO 👻
-Welcome to the Horrorhub wiki page! Horrorhub, a [Goodreads](https://www.goodreads.com/) clone, is a social cataloging application website utilizing a list-like system to let users organize and review horror movies that they have an interest in.
+# PokéFlex
+Welcome to the PokéFlex wiki page! PokéFlex, a [Goodreads](https://www.goodreads.com/) clone, is a social cataloging application website utilizing a list-like system to let trainers from different regions of the world organize and review Pokémon to help them catch ‘em all!
