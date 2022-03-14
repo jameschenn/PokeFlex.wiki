@@ -1,28 +1,28 @@
 # MVP LIST
 
-Horrorhub is a social cataloging application website with a list-like system to organize and review horror movies.
+Pokeflex is a social cataloging application website with a list-like system to organize and review pokemons.
 
-## 1. User Authentication 
-* Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site.
-* Users can't rate, write reviews, nor add/remove movies from watchlists without logging in. 
-* Logged in users are directed to their profile page.
-* Logged out users are directed to the homepage.
+## 1. Trainer Authentication 
+* Trainers can sign up, log in, and log out.
+* Trainers can use a demo log in to try the site.
+* Trainers can't rate, write reviews, nor add/remove pokemons from catchlists without logging in. 
+* Logged in trainers are directed to their profile page.
+* Logged out trainers are directed to the homepage.
 
-## 2. Movies
-* All users can view a list of horror movies.
-* If a user clicks on a movie link, the user is redirected to the movie's page, and the user can see information and reviews/ratings about that movie.
+## 2. Pokemon
+* All trainers can view a list of pokemons.
+* If a trainer clicks on a pokemon link, the trainer is redirected to the pokemon's page, and the trainer can see information and reviews/ratings about that pokemon.
 
-## 3. Watchlists
-* Logged in users has a personal list of movies
-* There are 3 separate lists in the watchlist (currently watching, watched, plan to watch)
-* Logged in users can add or remove movies to one of the three watchlists 
-* Logged in users can change the watch status of the movie
+## 3. Catchlists
+* Logged in trainers has a personal list of pokemons
+* There are 3 separate lists in the catchlist (need to catch, caught, plan to catch)
+* Logged in trainers can add or remove pokemon to one of the three catchlists 
+* Logged in trainers can change the catch status of the pokemon
 
 ## 4. Reviews
-* All users can view reviews and ratings of the movies from other users
-* Logged in users can add, edit, and delete their own reviews from the movie page
-* Logged in users can add a rating without adding a review
+* All trainers can view reviews and ratings of the pokemon from other trainers
+* Logged in trainers can add, edit, and delete their own reviews from the trainer page
+* Logged in trainers can add a rating without adding a review
 
 ## 5. Production README
 * Brief explanation of what the app is and does.
