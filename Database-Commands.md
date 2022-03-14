@@ -19,11 +19,11 @@ npx sequelize model:generate --name Trainer --attributes username:varchar,passwo
 
 npx sequelize model:generate --name Pokemon --attributes name:varchar,image:varchar,region:string,type:string
 
-npx sequelize model:generate -name Review --attributes review:text,rating:numeric,trainer_Id:integer,pokemon_Id:integer
+npx sequelize model:generate -name Review --attributes review:text,rating:numeric,trainerId:integer,pokemonId:integer
 
-npx sequelize model:generate -name Catchlist --attributes catchstatus:varchar,trainer_Id:integer
+npx sequelize model:generate -name Catchlist --attributes catchstatus:varchar,trainerId:integer
 
-npx sequelize model:generate -name CatchlistJoinPokemon --attributes pokemon_Id:integer,catchlist_Id:integer
+npx sequelize model:generate -name CatchlistJoinPokemon --attributes pokemonId:integer,catchlistId:integer
 
 npx sequelize seed:generate --name Trainers
 npx sequelize seed:generate --name Pokemon
@@ -52,8 +52,8 @@ module.exports = (sequelize, DataTypes) => {
     },
   }, {});
   Trainer.associate = function(models) {
-    Trainer.hasMany(models.Catchlist, { foreignKey: 'trainer_Id' });
-    Trainer.hasMany(models.Review, { foreignKey: 'trainer_Id' });
+    Trainer.hasMany(models.Catchlist, { foreignKey: 'trainerId' });
+    Trainer.hasMany(models.Review, { foreignKey: 'trainerId' });
   };
 
   return Trainer;
@@ -62,30 +62,30 @@ module.exports = (sequelize, DataTypes) => {
 Association:
 
 
-Trainer.hasMany(models.Catchlist, { foreignKey: 'trainer_Id' });
-Trainer.hasMany(models.Review, { foreignKey: 'trainer_Id' });
+Trainer.hasMany(models.Catchlist, { foreignKey: 'trainerId' });
+Trainer.hasMany(models.Review, { foreignKey: 'trainerId' });
 
 Pokemon
 const columnMapping = {
-  foreignKey: 'pokemon_Id',
+  foreignKey: 'pokemonId',
   through: 'CatchlistJoinPokemon',
-  otherKey: 'catchlist_Id'
+  otherKey: 'catchlistId'
 }
 Pokemon.belongsToMany(models.Catchlist, columnMapping)
 
-Pokemon.hasMany(models.Review, {foreignKey: 'pokemon_Id'})
+Pokemon.hasMany(models.Review, {foreignKey: 'pokemonId'})
 
 Review
-Review.belongsTo(models.Trainer, { foreignKey: 'trainer_Id'})
-Review.belongsTo(models.Pokemon, { foreignKey: 'pokemon_Id'})
+Review.belongsTo(models.Trainer, { foreignKey: 'trainerId'})
+Review.belongsTo(models.Pokemon, { foreignKey: 'pokemonId'})
 
 Catchlist
-Catchlist.belongsTo(model.Trainer, {foreignKey: 'pokemon_Id'})
+Catchlist.belongsTo(model.Trainer, {foreignKey: 'pokemonId'})
 
 const columnMapping = {
-  foreignKey: 'catchlist_Id'
+  foreignKey: 'catchlistId'
   through: 'CatchlistJoinPokemon'
-  otherKey: 'pokemon_Id'
+  otherKey: 'pokemonId'
 }
 Catchlist.belongsToMany(models.Pokemon, columnMapping)
 
