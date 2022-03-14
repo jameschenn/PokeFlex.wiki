@@ -23,7 +23,7 @@
 ## Pokemons
 
 ### Read
-* As a trainer, I can navigate to a page that displays all of the horror pokemons in the database.
+* As a trainer, I can navigate to a page that displays all of the pokemons in the database.
 * Acceptance Criteria: 
   * There should be a navigation link to the "/pokemons" page.
   * The list of pokemons should be easy to read and tell apart from one another
