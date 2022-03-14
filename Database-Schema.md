@@ -1,4 +1,4 @@
-![PokeFlex](https://user-images.githubusercontent.com/94093737/158233106-88a5339f-487b-4870-8633-fcec9627106e.png)
+![PokeFlex](https://user-images.githubusercontent.com/94093737/158259358-aa977ad3-f01e-4468-a028-c3b0f7e5689f.png)
 
 
 
@@ -19,9 +19,9 @@
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
-| name | varchar | not null |
-| image | varchar | not null |
-| region | string | not null |
+| name | string | not null |
+| image | string | not null |
+| description | text | not null |
 | type | string | not null |
 
 
@@ -44,7 +44,7 @@
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
-| catchstatus | varchar | not null |
+| catchstatus | string | not null |
 | trainerId | integer | not null |
 * `trainerId` references `trainers` table
 
