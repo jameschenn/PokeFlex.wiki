@@ -1,36 +1,36 @@
 # API Routes
 
-This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
+This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the trainer for specific features.
 
-## Watchlists
-* A logged in user can log into their user page
-  * `GET users/:userId/watchlist/title`
+## Catchlists
+* A logged in trainer can log into their trainer page
+  * `GET trainers/:trainerId/catchlist/name`
 
-* A logged in user may delete movies off their own watchlist without causing a redirect or refresh
-  * `DELETE users/:userId/watchlist/title`
+* A logged in trainer may delete pokemons off their own catchlist without causing a redirect or refresh
+  * `DELETE trainers/:trainerId/catchlist/name`
 
-* A logged in user can update their watchlist
-  * `PUT users/:userId/watchlist/title`
+* A logged in trainer can update their catchlist
+  * `PUT trainers/:trainerId/catchlist/name`
 
 
 ## Reviews
-* Any user can see any reviews of every movie
-  * `GET  movies/:movieId/reviews`
+* Any trainer can see any reviews of every pokemon
+  * `GET  pokemons/:pokemonId/reviews`
 
-* A logged in user may delete their own reviews without causing a redirect or refresh
-  * `DELETE users/:userId/reviews/:reviewsId`
+* A logged in trainer may delete their own reviews without causing a redirect or refresh
+  * `DELETE trainers/:trainerId/reviews/:reviewsId`
 
-* A logged in user can edit their reviews in every movie
-  * `PUT movies/:movieId/reviews/:reviewsId`
+* A logged in trainer can edit their reviews in every pokemon
+  * `PUT pokemons/:pokemonId/reviews/:reviewsId`
 
-* A logged in user can post a review to any movie
-  * `POST movies/:movieId/reviews`
+* A logged in trainer can post a review to any pokemon
+  * `POST pokemons/:pokemonId/reviews`
 
 
 
-## Movies
-* Any user (logged in or not logged in) can view the list of movies in the homepage
-  * `GET /movies`
+## Pokemons
+* Any trainer (logged in or not logged in) can view the list of pokemons in the homepage
+  * `GET /pokemons`
 
-* Any user can view any movie reviews my clicking on the specific movie (however, only logged in users can rate/write movie reviews)
-  * `GET /movies/:movieId`
+* Any trainer can view any pokemon reviews my clicking on the specific pokemon (however, only logged in trainers can rate/write pokemon reviews)
+  * `GET /pokemons/:pokemonId`
