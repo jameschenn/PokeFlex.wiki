@@ -1,10 +1,11 @@
-![horrorhub2](https://user-images.githubusercontent.com/94093737/157567529-080f3258-e858-4bdc-baf2-26a6408e8db1.png)
+![PokeFlex](https://user-images.githubusercontent.com/94093737/158233106-88a5339f-487b-4870-8633-fcec9627106e.png)
 
 
 
 
 
-## `users`
+
+## `trainers`
 | column name | column type | constraints|
 |-------------|-------------|------------|
 | id | integer | not null, primary key |
@@ -14,15 +15,15 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-## `movies`
+## `pokemons`
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
-| title | varchar | not null |
+| name | varchar | not null |
 | image | varchar | not null |
-| year | integer | not null |
-| cast | varchar | not null |
-| plot | text | not null |
+| region | string | not null |
+| type | string | not null |
+
 
 
 ## `reviews`
@@ -33,27 +34,27 @@
 | rating | numeric |  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-| user_Id | integer | not null |
-| movie_Id | integer | not null |
-* `user_Id` references `users` table
-* `movie_Id` references `movies` table
+| trainerId | integer | not null |
+| pokemonId | integer | not null |
+* `trainerId` references `trainers` table
+* `pokemonId` references `pokemons` table
 
 
-## `watchlists`
+## `catchlists`
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
-| watchstatus | varchar | not null |
-| user_Id | integer | not null |
-* `user_Id` references `users` table
+| catchstatus | varchar | not null |
+| trainerId | integer | not null |
+* `trainerId` references `trainers` table
 
 
-## `watchlistJoinMovies`
+## `catchlistJoinPokemons`
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
-| movie_Id | integer | not null |
-| watchlist_Id | integer | not null |
-* `movie_Id` references `movies` table
-* `watchlist_Id` references `watchlists` table
+| pokemonId | integer | not null |
+| catchlistId | integer | not null |
+* `pokemonId` references `pokemons` table
+* `catchlistId` references `catchlists` table
 
