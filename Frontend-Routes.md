@@ -33,7 +33,7 @@
     * Route to specific pokemon
       * GET /pokemons/:id
 
-## /catchlists/title
+## /catchlists/name
   * This route will get the trainer to their specific catchlist when logged in
     * Routes to specific catchlist
       * GET /catchlists/caught
