@@ -1,2 +1,2 @@
 # PokéFlex
-Welcome to the PokéFlex wiki page! PokéFlex, a [Goodreads](https://www.goodreads.com/) clone, is a social cataloging application website utilizing a list-like system to let trainers from different regions of the world organize and review Pokémon to help them catch ‘em all!
+Welcome to the PokéFlex wiki page! PokéFlex, a [Goodreads](https://www.goodreads.com/) clone, is a social cataloging application website utilizing a list-like system to help trainers from different regions of the world organize and review Pokémon to help them catch ‘em all!
