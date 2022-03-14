@@ -15,13 +15,13 @@ npx dotenv sequelize db:migrate:undo:all
 npx dotenv sequelize db:seed:all
 npx dotenv sequelize db:seed:undo:all
 
-npx sequelize model:generate --name Trainer --attributes username:varchar,password:string,emailAddress:varchar
+npx sequelize model:generate --name Trainer --attributes username:string,password:string,emailAddress:string
 
-npx sequelize model:generate --name Pokemon --attributes name:varchar,image:varchar,region:string,type:string
+npx sequelize model:generate --name Pokemon --attributes name:string,image:string,region:string,type:string
 
 npx sequelize model:generate -name Review --attributes review:text,rating:numeric,trainerId:integer,pokemonId:integer
 
-npx sequelize model:generate -name Catchlist --attributes catchstatus:varchar,trainerId:integer
+npx sequelize model:generate -name Catchlist --attributes catchstatus:string,trainerId:integer
 
 npx sequelize model:generate -name CatchlistJoinPokemon --attributes pokemonId:integer,catchlistId:integer
 
