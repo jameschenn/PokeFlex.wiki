@@ -3,47 +3,47 @@
   * GET /
   * GET /login
   * GET /signup
-  * GET /movies
-  * GET /watchlists
-  * GET /watchlists/watched
-  * GET /watchlists/watching
-  * GET /watchlists/to-watch
-  * GET /movies/:movieId/reviews
+  * GET /pokemons
+  * GET /catchlists
+  * GET /catchlists/caught
+  * GET /catchlists/currently-hunting
+  * GET /catchlists/plan-to-catch
+  * GET /pokemons/:pokemonId/reviews
 
 
 ## /signup
-  * This route will get the user to the sign up form
+  * This route will get the trainer to the sign up form
      * Routes to page
        * GET /signup
        * POST /signup
 
 ## /login
-  * This route will get the user to the log in form
+  * This route will get the trainer to the log in form
       * Routes to page
         * GET /login
         * POST /login
 
-## /movies
- * This page will display all movies in the movie list
+## /pokemons
+ * This page will display all pokemons in the pokemon list
     * Route to page
-      * GET /movies
+      * GET /pokemons
    
-## /movies/:id
-  * This page will get the user to a specific movie when clicked
-    * Route to specific movie
-      * GET /movies/:id
+## /pokemons/:id
+  * This page will get the trainer to a specific pokemon when clicked
+    * Route to specific pokemon
+      * GET /pokemons/:id
 
-## /watchlists/title
-  * This route will get the user to their specific watchlist when logged in
-    * Routes to specific watchlist
-      * GET /watchlists/watched
-      * GET /watchlists/watching
-      * GET /watchlists/to-watch
+## /catchlists/title
+  * This route will get the trainer to their specific catchlist when logged in
+    * Routes to specific catchlist
+      * GET /catchlists/caught
+      * GET /catchlists/currently-hunting
+      * GET /catchlists/plan-to-catch
 
-## /movies/:movieId/reviews
-  * This route will get the user to the reviews of every movie on the movie list
-     * Routes to get/post/update/delete movie reviews:
-       * GET /movies/:movieId/reviews/:reviewsId
-       * POST /movies/:movieId/reviews/
-       * PUT /movies/:movieId/reviews/:reviewsId
-       * DELETE /movies/:movieId/reviews/:reviewsId
+## /pokemons/:pokemonId/reviews
+  * This route will get the trainer to the reviews of every pokemon on the pokemon list
+     * Routes to get/post/update/delete pokemon reviews:
+       * GET /pokemons/:pokemonId/reviews/:reviewsId
+       * POST /pokemons/:pokemonId/reviews/
+       * PUT /pokemons/:pokemonId/reviews/:reviewsId
+       * DELETE /pokemons/:pokemonId/reviews/:reviewsId
