@@ -15,26 +15,26 @@ npx dotenv sequelize db:migrate:undo:all
 npx dotenv sequelize db:seed:all
 npx dotenv sequelize db:seed:undo:all
 
-npx sequelize model:generate --name User --attributes username:varchar,password:string,emailAddress:varchar
+npx sequelize model:generate --name Trainer --attributes username:varchar,password:string,emailAddress:varchar
 
-npx sequelize model:generate --name Movie --attributes title:varchar,image:varchar,year:integer,cast:varchar,plot:text
+npx sequelize model:generate --name Pokemon --attributes name:varchar,image:varchar,region:string,type:string
 
-npx sequelize model:generate -name Review --attributes review:text,rating:numeric,user_Id:integer,movie_Id:integer
+npx sequelize model:generate -name Review --attributes review:text,rating:numeric,trainer_Id:integer,pokemon_Id:integer
 
-npx sequelize model:generate -name Watchlist --attributes watchstatus:varchar,user_Id:integer
+npx sequelize model:generate -name Catchlist --attributes catchstatus:varchar,trainer_Id:integer
 
-npx sequelize model:generate -name WatchlistJoinMovie --attributes movie_Id:integer,watchlist_Id:integer
+npx sequelize model:generate -name CatchlistJoinPokemon --attributes pokemon_Id:integer,catchlist_Id:integer
 
-npx sequelize seed:generate --name Users
-npx sequelize seed:generate --name Movies
+npx sequelize seed:generate --name Trainers
+npx sequelize seed:generate --name Pokemon
 npx sequelize seed:generate --name Reviews
-npx sequelize seed:generate --name Watchlists
-npx sequelize seed:generate --name WatchlistJoinMovies
+npx sequelize seed:generate --name Catchlists
+npx sequelize seed:generate --name CatchlistJoinPokemon
 
 example model set up
 'use strict';
 module.exports = (sequelize, DataTypes) => {
-  const User = sequelize.define('User', {
+  const Trainer = sequelize.define('Trainer', {
     username: {
       allowNull: false,
       type: DataTypes.STRING(100),
@@ -51,43 +51,43 @@ module.exports = (sequelize, DataTypes) => {
       unique: true
     },
   }, {});
-  User.associate = function(models) {
-    User.hasMany(models.Watchlist, { foreignKey: 'user_Id' });
-    User.hasMany(models.Review, { foreignKey: 'user_Id' });
+  Trainer.associate = function(models) {
+    Trainer.hasMany(models.Catchlist, { foreignKey: 'trainer_Id' });
+    Trainer.hasMany(models.Review, { foreignKey: 'trainer_Id' });
   };
 
-  return User;
+  return Trainer;
 };
 
 Association:
 
-User
-User.hasMany(models.Watchlist, { foreignKey: 'user_Id' });
-User.hasMany(models.Review, { foreignKey: 'user_Id' });
 
-Movie
+Trainer.hasMany(models.Catchlist, { foreignKey: 'trainer_Id' });
+Trainer.hasMany(models.Review, { foreignKey: 'trainer_Id' });
+
+Pokemon
 const columnMapping = {
-  foreignKey: 'movieId',
-  through: 'WatchlistJoinMovie',
-  otherKey: 'watchlist_Id'
+  foreignKey: 'pokemon_Id',
+  through: 'CatchlistJoinPokemon',
+  otherKey: 'catchlist_Id'
 }
-Movie.belongsToMany(models.Watchlist, columnMapping)
+Pokemon.belongsToMany(models.Catchlist, columnMapping)
 
-Movie.hasMany(models.Review, {foreignKey: 'movie_Id'})
+Pokemon.hasMany(models.Review, {foreignKey: 'pokemon_Id'})
 
 Review
-Review.belongsTo(models.User, { foreignKey: 'user_Id'})
-Review.belongsTo(models.Movie, { foreignKey: 'movie_Id'})
+Review.belongsTo(models.Trainer, { foreignKey: 'trainer_Id'})
+Review.belongsTo(models.Pokemon, { foreignKey: 'pokemon_Id'})
 
-Watchlist
-Watchlist.belongsTo(model.User, {foreignKey: 'user_Id'})
+Catchlist
+Catchlist.belongsTo(model.Trainer, {foreignKey: 'pokemon_Id'})
 
 const columnMapping = {
-  foreignKey: 'watchlist_Id'
-  through: 'WatchlistJoinMovies'
-  otherKey: 'movie_Id'
+  foreignKey: 'catchlist_Id'
+  through: 'CatchlistJoinPokemon'
+  otherKey: 'pokemon_Id'
 }
-Watchlist.belongsToMany(models.Movie, columnMapping)
+Catchlist.belongsToMany(models.Pokemon, columnMapping)
 
-WatchlistJoinMovies
+CatchlistJoinPokemon
 *currently no associations 
