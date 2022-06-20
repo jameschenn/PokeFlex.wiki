@@ -5,13 +5,13 @@
 
 
 
-## `trainers`
+## `users`
 | column name | column type | constraints|
 |-------------|-------------|------------|
 | id | integer | not null, primary key |
-| username | varchar | not null, unique |
-| password | string | not null |
-| emailAddress | varchar | not null, unique |
+| first_name | varchar | not null |
+| last_name | varchar | not null |
+| email | varchar | not null, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
